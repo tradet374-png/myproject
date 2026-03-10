@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Global Airport Flight Info</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">Global Airport</div>
+    <nav>
+        <a href="#search">Search</a>
+        <a href="#flights">Flights</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<section class="hero">
+    <h1>Flight Information Center</h1>
+    <p>Check flight schedules and timings easily</p>
+</section>
+<section id="search" class="section">
+    <h2>Check Flight</h2>
+    <form class="flight-form">
+        <input type="text" name="flightNumber" placeholder="Flight Number (e.g., GA101)" required>
+        <input type="date" name="date" required>
+        <button type="submit">Search</button>
+    </form>
+</section>
+<section id="flights" class="section dark">
+    <h2>Flight Results</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Flight</th>
+                <th>From</th>
+                <th>To</th>
+                <th>Date</th>
+                <th>Departure</th>
+                <th>Arrival</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>GA101</td>
+                <td>New York</td>
+                <td>London</td>
+                <td>2026-06-15</td>
+                <td>08:30</td>
+                <td>20:45</td>
+                <td class="on-time">On Time</td>
+            </tr>
+            <tr>
+                <td>GA205</td>
+                <td>Paris</td>
+                <td>Sydney</td>
+                <td>2026-06-15</td>
+                <td>10:15</td>
+                <td>22:00</td>
+                <td class="delayed">Delayed</td>
+            </tr>
+            <tr>
+                <td>GA330</td>
+                <td>Dubai</td>
+                <td>Tokyo</td>
+                <td>2026-06-15</td>
+                <td>14:45</td>
+                <td>23:55</td>
+                <td class="boarding">Boarding</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        Welcome to Global Airport — your trusted source for up-to-date
+        flight schedules, status updates, and airport services.
+    </p>
+</section>
+<section id="contact" class="section dark">
+    <h2>Contact</h2>
+    <p>Email: support@globalairport.com</p>
+    <p>Phone: +1 555 987 6543</p>
+    <p>Office: 134 USA</p>
+</section>
+<footer>
+    © 2026 Global Airport | All Rights Reserved
+</footer>
+</body>
+</html>
